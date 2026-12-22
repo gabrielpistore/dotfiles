@@ -1,0 +1,13 @@
+{
+    "chat.disableAIFeatures": true,
+    "chat.titleBar.openInAgentsWindow.enabled": false,
+    "editor.fontSize": 12,
+    "window.menuBarVisibility": "toggle",
+    "workbench.activityBar.compact": true,
+    "workbench.colorTheme": "Min Dark",
+    "workbench.iconTheme": "symbols",
+    "workbench.layoutControl.enabled": false,
+    "workbench.navigationControl.enabled": false,
+    "workbench.productIconTheme": "fluent-icons",
+    "workbench.startupEditor": "none"
+}
