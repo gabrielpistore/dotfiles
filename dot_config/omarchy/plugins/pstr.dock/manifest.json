@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "pstr.dock",
+  "name": "Dock with minimize and restore",
+  "version": "1.0.0",
+  "author": "Omarchy",
+  "description": "Dock with focus outlines, running indicators and click-to-minimize and restore",
+  "kinds": [
+    "service"
+  ],
+  "entryPoints": {
+    "service": "src/Dock.qml"
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.dock"
+  }
+}

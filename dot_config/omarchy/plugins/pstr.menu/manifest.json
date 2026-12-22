@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "pstr.menu",
+  "name": "Menu",
+  "version": "1.0.0",
+  "author": "Omarchy",
+  "description": "Quickshell-powered Omarchy command menu",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "src/button/MenuButton.qml"
+  },
+  "barWidget": {
+    "displayName": "Menu",
+    "description": "Shows the focused app and launches the Omarchy menu",
+    "category": "Compositor",
+    "allowMultiple": false
+  }
+}
