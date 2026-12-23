@@ -1,6 +1,6 @@
 {
   "bar": {
-    "background": "glassy",
+    "background": "none",
     "layout": {
       "center": [
         {
@@ -118,8 +118,8 @@
       "omawrite",
       "cliamp"
     ],
-    "position": "left",
-    "visibility": "always"
+    "position": "bottom",
+    "visibility": "first-app"
   },
   "idle": {
     "lock": 300,
